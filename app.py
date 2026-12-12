@@ -8,3 +8,4 @@ def apply_discount(total, discount):
 print("ONLINE SHOPPING APPLICATION")
 print("Total Amount:", calculate_total(500, 2))
 print("Discounted Amount:", apply_discount(1000, 10))
+print("Thank you for shopping with us!")
